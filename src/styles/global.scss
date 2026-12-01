@@ -1,0 +1,9 @@
+@use 'tokens';
+@use 'reset';
+
+body {
+  background-color: tokens.$color-background;
+  color: tokens.$color-text;
+  font-family: tokens.$font-family-base;
+  padding: tokens.$spacing-xl;
+}

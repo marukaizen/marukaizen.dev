@@ -1,0 +1,37 @@
+// Base theme
+
+$color-background: #13191e;
+$color-surface: #1c2329;
+$color-text: #ffffff;
+
+// Primitive tokens
+$color-purple: #a065aa;
+$color-blue: #4f72b8;
+$color-teal: #00b29a;
+$color-cyan: #0099ae;
+
+$color-green: #6abb81;
+$color-lime: #bdce30;
+
+$color-pink: #ee4d7a;
+$color-red: #ef4c45;
+$color-orange: #f4792b;
+$color-amber: #faa634;
+
+// Semantic tokens
+$color-primary: $color-blue;
+$color-secondary: $color-purple;
+$color-accent: $color-teal;
+
+// Typography
+$font-family-base: -apple-system, BlinkMacSystemFont,
+  "Segoe UI", Helvetica, Arial, sans-serif;
+
+// Spacing
+$spacing-xs: 0.25rem;
+$spacing-sm: 0.5rem;
+$spacing-md: 1rem;
+$spacing-lg: 1.5rem;
+$spacing-xl: 2rem;
+$spacing-2xl: 3rem;
+$spacing-3xl: 4rem;
