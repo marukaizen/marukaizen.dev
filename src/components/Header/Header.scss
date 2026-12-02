@@ -1,0 +1,45 @@
+@use "../../styles/tokens";
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: tokens.$spacing-lg;
+  background-color: tokens.$color-surface;
+
+  &__brand {
+    color: tokens.$color-text;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  &__nav-list {
+    display: flex;
+    align-items: center;
+    gap: tokens.$spacing-lg;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  &__nav-item {
+    color: tokens.$color-text;
+    text-decoration: none;
+
+    &--purple {
+      color: tokens.$color-purple;
+    }
+    &--teal {
+      color: tokens.$color-teal;
+    }
+    &--blue {
+      color: tokens.$color-blue;
+    }
+    &--green {
+      color: tokens.$color-green;
+    }
+    &--amber {
+      color: tokens.$color-amber;
+    }
+  }
+}
