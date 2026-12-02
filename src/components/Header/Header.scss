@@ -26,20 +26,11 @@
     color: tokens.$color-text;
     text-decoration: none;
 
-    &--purple {
-      color: tokens.$color-purple;
-    }
-    &--teal {
-      color: tokens.$color-teal;
-    }
-    &--blue {
-      color: tokens.$color-blue;
-    }
-    &--green {
-      color: tokens.$color-green;
-    }
-    &--amber {
-      color: tokens.$color-amber;
+    // Generate color classes for each navigation item based on the navigation palette
+    @each $name, $color in tokens.$navigation-colors {
+      &--#{$name} {
+        color: $color;
+      }
     }
   }
 }
