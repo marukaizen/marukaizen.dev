@@ -1,0 +1,25 @@
+@use "../../styles/tokens";
+
+.hero {
+  position: relative;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  padding: tokens.$spacing-3xl;
+  overflow: hidden;
+
+  &__content {
+    position: relative;
+    z-index: 1;
+  }
+
+  &__title {
+    font-size: 3rem;
+    font-weight: 400;
+  }
+
+  &__motto {
+    margin-top: tokens.$spacing-md;
+    font-size: 1.25rem;
+  }
+}
