@@ -22,4 +22,9 @@
     margin-top: tokens.$spacing-md;
     font-size: 1.25rem;
   }
+
+  &__decoration {
+    position: absolute;
+    pointer-events: none;
+  }
 }

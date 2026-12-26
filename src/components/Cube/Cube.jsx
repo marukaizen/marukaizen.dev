@@ -9,6 +9,7 @@ function Cube({
   duration = 3,
   delay = 0,
   distance = 12,
+  style,
 }) {
   const gradientId = useId();
 
@@ -27,6 +28,7 @@ function Cube({
         "--cube-duration": `${duration}s`,
         "--cube-distance": `${distance}px`,
         "--cube-delay": `${delay}s`,
+        ...style,
       }}
     >
       <defs>
