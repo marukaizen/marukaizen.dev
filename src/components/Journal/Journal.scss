@@ -1,0 +1,65 @@
+@use "../../styles/tokens";
+
+.journal {
+  padding: clamp(
+    tokens.$spacing-md,
+    5vw,
+    tokens.$spacing-3xl
+  );
+
+  background-color: tokens.$color-surface;
+
+  &__title {
+    font-size: clamp(1.75rem, 1.5rem + 2vw, 3rem);
+    font-weight: 400;
+  }
+
+  &__subtitle {
+    margin-top: tokens.$spacing-sm;
+    color: tokens.$color-text-muted;
+  }
+
+  &__posts {
+    margin-top: tokens.$spacing-xl;
+  }
+
+  &__post {
+    border-top: 1px solid tokens.$color-divider;
+    padding-block: tokens.$spacing-xl;
+  }
+
+  &__post-title {
+    font-size: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+    font-weight: 400;
+  }
+
+  &__post-date {
+    display: block;
+    margin-top: tokens.$spacing-sm;
+    color: tokens.$color-text-muted;
+    font-size: 0.875rem;
+  }
+
+  &__post-description {
+    margin-top: tokens.$spacing-md;
+    line-height: 1.6;
+  }
+
+  &__post-tags {
+    margin-top: tokens.$spacing-md;
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: tokens.$spacing-xs;
+
+    li {
+      padding: tokens.$spacing-xs tokens.$spacing-sm;
+      background-color: tokens.$color-background;
+      border: 1px solid tokens.$color-divider;
+      border-radius: 4px;
+      color: tokens.$color-text-muted;
+      font-size: 0.875rem;
+    }
+  }
+}
