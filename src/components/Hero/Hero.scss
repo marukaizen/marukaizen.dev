@@ -7,6 +7,21 @@
   align-items: center;
   padding: tokens.$spacing-3xl;
   overflow: hidden;
+  background-image: radial-gradient(
+    ellipse at 80% 35%,
+    rgba(tokens.$color-blue, 0.12),
+    transparent 65%
+  ),
+  radial-gradient(
+    ellipse at 95% 85%,
+    rgba(tokens.$color-teal, 0.05),
+    transparent 50%
+  ),
+  radial-gradient(
+    ellipse at 15% 10%,
+    rgba(tokens.$color-purple, 0.08),
+    transparent 55%
+  );
 
   &__content {
     position: relative;
