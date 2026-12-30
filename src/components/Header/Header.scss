@@ -6,6 +6,7 @@
   justify-content: space-between;
   padding: tokens.$spacing-lg;
   background-color: tokens.$color-surface;
+  flex-wrap: wrap;
 
   &__brand {
     color: tokens.$color-text;
@@ -13,10 +14,29 @@
     font-weight: 600;
   }
 
+  &__menu-toggle {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: tokens.$color-text;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  &__navigation {
+    display: none;
+    width: 100%;
+
+    &--open {
+      display: block;
+    }
+  }
+
   &__nav-list {
     display: flex;
-    align-items: center;
-    gap: tokens.$spacing-lg;
+    flex-direction: column;
+    align-items: flex-start;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -69,6 +89,23 @@
       &::after {
         transition: none;
       }
+    }
+  }
+
+  @media (min-width: tokens.$breakpoint-md) {
+    &__menu-toggle {
+      display: none;
+    }
+
+    &__navigation {
+      display: block;
+      width: auto;
+    }
+
+    &__nav-list {
+      flex-direction: row;
+      align-items: center;
+      gap: tokens.$spacing-lg;
     }
   }
 }
