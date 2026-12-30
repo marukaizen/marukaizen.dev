@@ -2,7 +2,7 @@
 
 .hero {
   position: relative;
-  min-height: 480px;
+  min-height: 360px;
   display: flex;
   align-items: center;
   padding: clamp(tokens.$spacing-md, 5vw, tokens.$spacing-3xl);
@@ -23,8 +23,11 @@
       rgba(tokens.$color-purple, 0.08),
       transparent 55%
     );
+  transition: min-height 0.3s ease;
 
   @media (max-width: tokens.$breakpoint-md) {
+    min-height: 280px;
+
     &__decoration {
       filter: opacity(0.35);
     }
@@ -60,5 +63,7 @@
   &__decoration {
     position: absolute;
     pointer-events: none;
+    opacity: 1;
+    transition: opacity 0.3s ease;
   }
 }
